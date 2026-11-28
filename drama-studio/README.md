@@ -15,5 +15,8 @@
 ## 아직 연결되지 않은 기능
 AI 이미지/영상 생성, 음성 합성, MP4 렌더링, 계정 로그인 및 클라우드 동기화. 무료 GPU와 지속 운영 조건이 확인된 뒤 별도 모듈로 연결합니다.
 
+## 온라인 배포
+GitHub Pages의 Build and deployment Source를 GitHub Actions로 설정한 뒤, `vibe-drama-studio` 브랜치에 변경 사항이 push되면 배포 워크플로가 실행되도록 구성되어 있습니다.
+
 ## 실행
 GitHub Pages에 게시하거나 drama-studio/index.html을 브라우저에서 열어 실행할 수 있습니다.
